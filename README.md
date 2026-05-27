@@ -31,5 +31,5 @@ Git • Linux • VS Code • Visual Studio
 
 ## 🌍 Languages
 - Polish - Native
-- English - B2/C1
+- English - C1
 - Spanish - C1
