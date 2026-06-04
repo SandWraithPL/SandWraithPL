@@ -20,11 +20,13 @@ I'm a Computer Science student at the University of Silesia interested in Unreal
 ### Murk
 
 A game jam project created in Unreal Engine 5 focused on atmospheric gameplay and rapid prototyping.
+
 🔗 https://sp00kysadness.itch.io/murk
 
 ### Johnny of the Horse Division
 
 A team-based Unreal Engine 5 game jam project developed under strict time constraints.
+
 🔗 https://kotki-male-7.itch.io/johnny-of-the-horse-division
 
 ## 💻 Technologies & Tools
